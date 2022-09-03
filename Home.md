@@ -1,0 +1,2 @@
+Welcome to the samir0202.github.io wiki!
+Hello! I'm Samir Kumar Dubey, from Saran (Bihar). Working at Mindtree and Student of WILP-Master of Technology (M.Tech) from BITS Pilani sponsored By Mindtree Ltd.
